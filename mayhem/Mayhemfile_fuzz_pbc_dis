@@ -1,0 +1,9 @@
+project: savantenvs/parrot
+target: fuzz_pbc_dis
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_pbc_dis/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_pbc_dis
+    libfuzzer: true
+    timeout: 10

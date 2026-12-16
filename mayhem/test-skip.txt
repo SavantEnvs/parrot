@@ -1,0 +1,4 @@
+# Test programs (regex, one per line, matched against t/<dir>/<file>.t) that mayhem/test.sh skips.
+# The Packfile* PMC tests already fail on a plain, unsanitized upstream build of this commit
+# (mayhem/build-test), so they cannot serve as an oracle.
+t/pmc/packfile.*\.t
